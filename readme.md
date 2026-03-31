@@ -79,6 +79,14 @@ Flatten → Dense(256) → BatchNorm → Dropout(0.5) → Dense(output)
 
 ---
 
+## Images
+![alt text](<Screenshot 2026-03-29 141908.png>)
+![alt text](<Screenshot 2026-03-29 142039.png>)
+![alt text](<Screenshot 2026-03-29 214342.png>)
+![alt text](<Screenshot 2026-03-29 220156.png>)
+
+---
+
 ## Requirements
 ```
 numpy>=1.24
