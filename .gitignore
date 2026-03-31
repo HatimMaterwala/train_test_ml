@@ -1,0 +1,4 @@
+__pycache__/
+Q1/train/
+Q1/test/
+Q2/*.csv
