@@ -42,34 +42,6 @@ The goal was to achieve **90%+ accuracy** and identify the best-performing model
 
 ---
 
-## Project Structure
-```
-├── Q1/                          # Cat vs Dog dataset
-│   ├── train/
-│   │   ├── cat/
-│   │   └── dog/
-│   └── test/
-│       ├── cat/
-│       └── dog/
-│
-├── Q2/                          # MNIST dataset
-│   ├── mnist_train.csv
-│   └── mnist_test.csv
-│
-├── utils/
-│   └── feature_extractor.py     # HOG + colour histogram extraction
-│
-├── train.py                     # Train all 4 models on Cat vs Dog
-├── inference.py                 # Test Cat vs Dog models on internet images
-├── train_mnist.py               # Train all 4 models on MNIST
-├── inference_mnist.py           # Test MNIST models on test set
-├── models/                      # Saved trained models (auto-created)
-├── results/                     # Plots and confusion matrices (auto-created)
-└── requirements.txt
-```
-
----
-
 ## Methods
 
 ### Feature Engineering (Traditional ML)
@@ -92,51 +64,6 @@ Conv2D(64) → BatchNorm → Conv2D(64) → MaxPool → Dropout(0.25)
 Conv2D(128) → BatchNorm → Conv2D(128) → MaxPool → Dropout(0.25)
 Flatten → Dense(256) → BatchNorm → Dropout(0.5) → Dense(output)
 ```
-
----
-
-## Setup & Usage
-
-### 1. Install dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 2. Cat vs Dog Classification
-```bash
-# Train all 4 models
-python train.py
-
-# Test on internet images
-python inference.py
-```
-
-### 3. MNIST Classification
-```bash
-# Train all 4 models
-python train_mnist.py
-
-# Run inference
-python inference_mnist.py
-```
-
----
-
-## Output Files
-
-After training, the following are auto-generated:
-
-**Models saved to `models/`**
-- `knn_model.pkl`, `svm_model.pkl`, `mlp_model.pkl`
-- `cnn_model.h5`, `cnn_best.h5`
-
-**Plots saved to `results/`**
-- Confusion matrices for each model
-- CNN training/validation accuracy and loss curves
-- MLP loss curve
-- KNN k-vs-accuracy plot
-- Final model comparison bar chart
-- Internet image prediction grid
 
 ---
 
